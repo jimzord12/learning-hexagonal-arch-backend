@@ -1,0 +1,27 @@
+{
+  "name": "learning-hexagonal-arch-backend",
+  "private": true,
+  "packageManager": "pnpm@10.8.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "turbo run test",
+    "test:postgres": "pnpm --filter @repo/api-express test:postgres",
+    "typecheck": "turbo run typecheck",
+    "db:push": "pnpm --filter @repo/infrastructure db:push"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "@eslint/js": "^9.24.0",
+    "drizzle-kit": "^0.30.6",
+    "eslint": "^9.24.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.29.0"
+  }
+}

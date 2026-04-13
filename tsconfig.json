@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": ["drizzle.config.ts"],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/domain" },
+    { "path": "./packages/application" },
+    { "path": "./packages/infrastructure" },
+    { "path": "./packages/testing" },
+    { "path": "./apps/api-express" }
+  ]
+}

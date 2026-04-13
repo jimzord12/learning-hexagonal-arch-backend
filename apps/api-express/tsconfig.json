@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "rootDir": ".",
+    "outDir": "dist",
+    "types": ["vitest/importMeta"]
+  },
+  "references": [
+    { "path": "../../packages/application" },
+    { "path": "../../packages/infrastructure" },
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/testing" }
+  ],
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}
